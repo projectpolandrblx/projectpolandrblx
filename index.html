@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Poland</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+
+<header class="nav">
+  <div class="logo">Project Poland</div>
+
+  <div class="nav-right">
+    <a href="#">Moderation lookup</a>
+    <button id="themeToggle">🌙</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <h1>Drive Through Poland</h1>
+    <p>
+      Realistic driving experience with detailed environments, cars and weather.
+    </p>
+
+    <div class="buttons">
+      <button class="btn primary">Play Now</button>
+      <button class="btn ghost">Learn More</button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img src="https://tr.rbxcdn.com/180DAY-f4800b3aea32a6d02f4faa1f12502c1e/768/432/Image/Webp/noFilter">
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+
+  <!-- VEHICLES -->
+  <div class="feature-row">
+    <div class="feature-text">
+      <h2>Vehicles</h2>
+      <p>
+        Drive a wide range of detailed Polish and European cars with realistic handling.
+      </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+  </div>
+
+
+  <!-- WEATHER -->
+  <div class="feature-row">
+    <div class="feature-text">
+      <h2>World</h2>
+      <p>
+        ..
+      </p>
+    </div>
+    <img src="https://tr.rbxcdn.com/180DAY-d2ac755043071def50dac474356712bc/768/432/Image/Webp/noFilter">
+  </div>
+
+</section>
+
+<!-- DISCORD -->
+<section class="discord">
+  <div class="discord-card">
+
+    <div>
+      <h2>Join our Discord</h2>
+      <p>Stay updated and chat with community.</p>
+      <button class="btn discord-btn">Join</button>
+    </div>
+
+    <iframe src="https://discord.com/widget?id=1272501652749942815&theme=dark"
+      width="300" height="400"></iframe>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2024-2026 Project Poland</p>
+</footer>
+
+<script>
+const toggle = document.getElementById('themeToggle');
+const body = document.body;
+
+toggle.onclick = () => {
+  const current = body.getAttribute('data-theme');
+  const next = current === 'dark' ? 'light' : 'dark';
+  body.setAttribute('data-theme', next);
+  toggle.textContent = next === 'dark' ? '☀️' : '🌙';
+};
+</script>
+
+</body>
+</html>
